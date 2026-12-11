@@ -1,6 +1,11 @@
 import os
 
-ENTRY = "Four billion years watching: lovely oceans, impressive lights, but the tenants keep redecorating with smoke. Three stars."
+PARTS = [
+    "Four billion years watching: lovely oceans, ",
+    "impressive lights, but the tenants keep ",
+    "redecorating with smoke. Three stars.",
+]
+ENTRY = "".join(PARTS)
 
 
 def emit_entry():
